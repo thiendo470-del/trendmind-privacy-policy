@@ -1,0 +1,1 @@
+# trendmind-privacy-policy
